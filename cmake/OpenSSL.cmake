@@ -17,6 +17,13 @@ if (WITH_TLS)
 
     find_package(OpenSSL)
 
+    if (BUILD_STATIC AND XMRIG_DEPS)
+        set(OPENSSL_LIBRARIES
+            "${XMRIG_DEPS}/lib/libssl.a"
+            "${XMRIG_DEPS}/lib/libcrypto.a"
+        )
+    endif()
+
     if (OPENSSL_FOUND)
         set(TLS_SOURCES
             src/base/net/stratum/Tls.cpp

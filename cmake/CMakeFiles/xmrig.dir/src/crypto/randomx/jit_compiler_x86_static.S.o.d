@@ -1,0 +1,28 @@
+CMakeFiles/xmrig.dir/src/crypto/randomx/jit_compiler_x86_static.S.o: \
+ /tmp/xmrig/src/crypto/randomx/jit_compiler_x86_static.S \
+ /usr/include/stdc-predef.h \
+ /tmp/xmrig/src/crypto/randomx/asm/program_prologue_linux.inc \
+ /tmp/xmrig/src/crypto/randomx/asm/program_xmm_constants.inc \
+ /tmp/xmrig/src/crypto/randomx/asm/program_imul_rcp_store.inc \
+ /tmp/xmrig/src/crypto/randomx/asm/program_loop_load.inc \
+ /tmp/xmrig/src/crypto/randomx/asm/program_loop_load_xop.inc \
+ /tmp/xmrig/src/crypto/randomx/asm/program_read_dataset.inc \
+ /tmp/xmrig/src/crypto/randomx/asm/program_read_dataset_v2.inc \
+ /tmp/xmrig/src/crypto/randomx/asm/program_read_dataset_sshash_init.inc \
+ /tmp/xmrig/src/crypto/randomx/asm/program_read_dataset_sshash_fin.inc \
+ /tmp/xmrig/src/crypto/randomx/asm/program_loop_store.inc \
+ /tmp/xmrig/src/crypto/randomx/asm/program_loop_store_hard_aes.inc \
+ /tmp/xmrig/src/crypto/randomx/asm/program_loop_store_soft_aes.inc \
+ /tmp/xmrig/src/crypto/randomx/asm/program_sshash_avx2_save_registers.inc \
+ /tmp/xmrig/src/crypto/randomx/asm/program_sshash_avx2_constants.inc \
+ /tmp/xmrig/src/crypto/randomx/asm/program_sshash_avx2_loop_begin.inc \
+ /tmp/xmrig/src/crypto/randomx/asm/program_sshash_avx2_loop_end.inc \
+ /tmp/xmrig/src/crypto/randomx/asm/program_sshash_avx2_epilogue.inc \
+ /tmp/xmrig/src/crypto/randomx/asm/program_sshash_avx2_ssh_load.inc \
+ /tmp/xmrig/src/crypto/randomx/asm/program_sshash_avx2_ssh_prefetch.inc \
+ /tmp/xmrig/src/crypto/randomx/asm/program_epilogue_store.inc \
+ /tmp/xmrig/src/crypto/randomx/asm/program_epilogue_linux.inc \
+ /tmp/xmrig/src/crypto/randomx/asm/program_sshash_load.inc \
+ /tmp/xmrig/src/crypto/randomx/asm/program_sshash_prefetch.inc \
+ /tmp/xmrig/src/crypto/randomx/asm/program_sshash_constants.inc \
+ /tmp/xmrig/src/crypto/randomx/asm/randomx_reciprocal.inc

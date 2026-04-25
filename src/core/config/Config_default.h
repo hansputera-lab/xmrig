@@ -47,21 +47,21 @@ R"===(
     "randomx": {
         "init": -1,
         "init-avx2": -1,
-        "mode": "auto",
-        "1gb-pages": false,
+        "mode": "fast",
+        "1gb-pages": true,
         "rdmsr": true,
         "wrmsr": true,
-        "cache_qos": false,
+        "cache_qos": true,
         "numa": true,
         "scratchpad_prefetch_mode": 1
     },
     "cpu": {
         "enabled": true,
         "huge-pages": true,
-        "huge-pages-jit": false,
+        "huge-pages-jit": true,
         "hw-aes": null,
-        "priority": null,
-        "memory-pool": false,
+        "priority": 5,
+        "memory-pool": true,
         "yield": true,
         "max-threads-hint": 100,
         "asm": true,
@@ -85,7 +85,7 @@ R"===(
         "cn/0": false,
         "cn-lite/0": false
     },
-    "donate-level": 1,
+    "donate-level": 0,
     "donate-over-proxy": 1,
     "log-file": null,
     "pools": [

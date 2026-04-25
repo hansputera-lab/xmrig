@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"/tmp/xmrig/cmake/cmake_install.cmake",
+		"/tmp/xmrig/cmake/src/3rdparty/argon2/cmake_install.cmake",
+		"/tmp/xmrig/cmake/src/3rdparty/libethash/cmake_install.cmake",
+		"/tmp/xmrig/cmake/src/crypto/ghostrider/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
